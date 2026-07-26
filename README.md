@@ -1,4 +1,4 @@
-# BASIC — A Toy Programming Language in Python
+# BASIC — A Toy Programming Language in Python.
 
 A small interpreted language, implemented from scratch in Python: hand-written lexer, recursive-descent parser, and tree-walking interpreter. No external dependencies.
 
@@ -142,3 +142,6 @@ VAR x = q
 ```
 
 Runtime errors additionally print a call-stack traceback through any nested function calls.
+
+
+Notes: This program was made by me in 2020 so some of the programming practices might be a little outdated but came across it recently so I thought I would upload here.
