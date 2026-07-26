@@ -142,7 +142,3 @@ VAR x = q
 ```
 
 Runtime errors additionally print a call-stack traceback through any nested function calls.
-
-## Notes
-
-This was built by following the well-known "make your own programming language in Python" style tutorial pattern (lexer → parser → interpreter). It's a good reference for understanding how interpreters work, and easy to extend — the built-in function table (`global_symbol_table` at the bottom of `basic.py`) and the `BuiltInFunction.execute_*` methods are the easiest places to add new features.
